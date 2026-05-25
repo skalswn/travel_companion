@@ -1,0 +1,89 @@
+{
+  "links": [
+    {
+      "title": "카가와 와이드패스 (JR West tabiwa)",
+      "url": "https://www.westjr.co.jp/global/kr/ticket/pass/kagawa_mini/",
+      "desc": "3일권 구매·교환 안내"
+    },
+    {
+      "title": "진에어 예약 확인",
+      "url": "https://www.jinair.com/",
+      "desc": "LJ359 / LJ360 항공편"
+    },
+    {
+      "title": "다카마쓰 날씨 (기상청)",
+      "url": "https://weather.com/ko-KR/weather/today/l/JAXX0078",
+      "desc": "여행지 일기예보"
+    },
+    {
+      "title": "구글 지도 - 다카마쓰",
+      "url": "https://www.google.com/maps/place/Takamatsu,+Kagawa,+Japan",
+      "desc": "지도/길찾기"
+    },
+    {
+      "title": "다카마쓰 코토덴 (시내 교통)",
+      "url": "https://www.kotoden.co.jp/",
+      "desc": "노면전차·버스 노선"
+    },
+    {
+      "title": "쇼도시마 페리/올리브버스",
+      "url": "https://www.shodoshima.or.jp/",
+      "desc": "페리·버스 시간표"
+    },
+    {
+      "title": "환율 계산기 (네이버)",
+      "url": "https://search.naver.com/search.naver?query=엔화환율",
+      "desc": "JPY/KRW 환율"
+    },
+    {
+      "title": "카가와 와이드패스",
+      "url": "https://app.tabi-wester.westjr.co.jp/eticketDetails?ticket_id=J0000900",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "코토덴 온천 입욕·승차권",
+      "url": "https://www.kotoden.co.jp/publichtm/kotoden/ticket/kotoden_onsen/index.html",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "다카마쓰성 입장료(공식)",
+      "url": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "리쓰린공원 입장료(공식)",
+      "url": "https://www.my-kagawa.jp/ritsuringarden/feature/ritsuringarden/guide",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "오카야마 고라쿠엔(공식)",
+      "url": "https://okayama-korakuen.jp/section/korea/guide/index.html",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "국제료비페리(쇼도시마 페리)",
+      "url": "https://ryobi-shodoshima.jp/timetable/timetable_takamatsu/",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "쇼도시마 올리브버스 시간표",
+      "url": "https://www.shodoshima-olive-bus.com/dia/",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "쇼도시마 올리브버스 坂手線 下り PDF",
+      "url": "https://www.shodoshima-olive-bus.com/wp/wp-content/uploads/2021/09/dia_sakate_kudari.pdf",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "쇼도시마 올리브버스 坂手線 上り PDF",
+      "url": "https://www.shodoshima-olive-bus.com/wp/wp-content/uploads/2021/11/dia_sakate_nobori.pdf",
+      "desc": "공식 출처"
+    },
+    {
+      "title": "다카마쓰공항 리무진버스",
+      "url": "https://www.kotoden.co.jp/publichtm/bus/limousine/index.html",
+      "desc": "공식 출처"
+    }
+  ]
+}

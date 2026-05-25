@@ -1,0 +1,33 @@
+{
+  "categoriesJpy": [
+    {
+      "name": "교통비",
+      "amount": 8300
+    },
+    {
+      "name": "식비",
+      "amount": 21500
+    },
+    {
+      "name": "기타(입장료/쇼핑)",
+      "amount": 3100
+    }
+  ],
+  "totalJpy": 32900,
+  "krwItems": [
+    {
+      "name": "항공권",
+      "amount": 300000
+    },
+    {
+      "name": "여행경비(엔→원)",
+      "amount": 312550
+    },
+    {
+      "name": "숙박비",
+      "amount": 200000
+    }
+  ],
+  "totalKrw": 812550,
+  "rate": 9.5
+}

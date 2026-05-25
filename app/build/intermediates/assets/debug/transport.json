@@ -1,0 +1,297 @@
+{
+  "refs": [
+    {
+      "date": "패스",
+      "segment": "오카야마·카가와 와이드패스 범위 확인",
+      "pass": "5/28~5/30",
+      "boardAt": "tabiwa 앱 / 패스 화면",
+      "mode": "디지털 패스",
+      "alightAt": "각 교통기관 직원 확인",
+      "checkpoint": "JR 보통/쾌속 자유석, 지정 버스, 지정 선박만 해당",
+      "urls": [
+        "https://tickets.jr-odekake.net/shohindb/view/consumer/tokutoku/download.html?fileId=20260223202038624&newwindow=true",
+        "https://app.tabi-wester.westjr.co.jp/eticketDetails?ticket_id=J0000900"
+      ],
+      "memo": "공식 PDF 기준: JR 오카야마~구라시키, 오카야마~우타즈, 다카마쓰~고토히라 등 / 선박은 신오카야마~토노쇼, 다카마쓰~이케다."
+    },
+    {
+      "date": "5/27",
+      "segment": "다카마쓰공항 → JR 다카마쓰역",
+      "pass": "패스 외",
+      "boardAt": "다카마쓰공항 2번 승차장",
+      "mode": "공항 리무진버스",
+      "alightAt": "JR 다카마쓰역 6번 하차장",
+      "checkpoint": "국제선 도착 약 45분 후 출발 예정. 항공편 지연 시 버스가 기다리는 구조이나 연결 보장은 아님.",
+      "urls": [
+        "https://www.kotoden.co.jp/publichtm/bus/limousine/2012/pdf/20260329nobori.pdf"
+      ],
+      "memo": "현금/교통IC 사용 가능. 공항 도착 후 2번 승차장으로 이동."
+    },
+    {
+      "date": "5/28",
+      "segment": "다카마쓰 → 오카야마",
+      "pass": "패스 1일차 / 적용 가능",
+      "boardAt": "JR 다카마쓰역",
+      "mode": "JR 쾌속 마린라이너",
+      "alightAt": "JR 오카야마역",
+      "checkpoint": "마린라이너는 보통차 자유석 기준으로 패스 범위에 맞음. 지정석/그린은 별도 확인.",
+      "urls": [
+        "https://japantravel.navitime.com/en/area/jp/depArrTimeList/00002576/00000859/00000035?direction=down"
+      ],
+      "memo": "시간표는 전날 재확인. 역 개찰은 패스 화면을 직원에게 제시하는 방식일 수 있음."
+    },
+    {
+      "date": "5/28",
+      "segment": "오카야마역 → 오카야마성/고라쿠엔 방향",
+      "pass": "일반적으로 별도",
+      "boardAt": "오카야마역 앞 전차 정류장",
+      "mode": "오카야마 전기궤도 / 노면전차",
+      "alightAt": "시로시타 등 목적지 근처 정류장",
+      "checkpoint": "오카야마 시내 전차는 오카야마·카가와 와이드패스 공식 범위에 보이지 않으므로 별도 결제 전제로 둠.",
+      "urls": [
+        "https://okayama-kido.co.jp/tram/route-map/"
+      ],
+      "memo": "오카야마성·고라쿠엔 이동용. 현장 노선도에서 Higashiyama Line 방향 확인."
+    },
+    {
+      "date": "5/28",
+      "segment": "오카야마 → 구라시키",
+      "pass": "패스 1일차 / 적용 가능",
+      "boardAt": "JR 오카야마역",
+      "mode": "JR 산요선",
+      "alightAt": "JR 구라시키역",
+      "checkpoint": "공식 패스 범위에 산요선 오카야마~구라시키 포함.",
+      "urls": [
+        "https://japantravel.navitime.com/en/area/jp/depArrTimeList/00000859/00005353/00000070?direction=down"
+      ],
+      "memo": "구라시키 미관지구는 구라시키역 남쪽 출구에서 도보 이동."
+    },
+    {
+      "date": "5/28",
+      "segment": "구라시키 → 오카야마 → 다카마쓰",
+      "pass": "패스 1일차 / 적용 가능",
+      "boardAt": "JR 구라시키역 / JR 오카야마역",
+      "mode": "JR 산요선 + 쾌속 마린라이너",
+      "alightAt": "JR 다카마쓰역",
+      "checkpoint": "오카야마 환승 후 마린라이너 이용. 보통차 자유석 기준.",
+      "urls": [
+        "https://japantravel.navitime.com/en/area/jp/depArrTimeList/00000859/00002576/00000078?direction=down"
+      ],
+      "memo": "저녁 복귀라 시간표 여유 확인. 구라시키→오카야마 구간도 패스 범위."
+    },
+    {
+      "date": "5/29",
+      "segment": "JR 다카마쓰역/숙소 → 다카마쓰항",
+      "pass": "도보",
+      "boardAt": "JR 다카마쓰역 북쪽 / 숙소",
+      "mode": "도보",
+      "alightAt": "다카마쓰항 국제료비페리 승선장",
+      "checkpoint": "JR 다카마쓰역에서 다카마쓰항까지 도보 약 10분 거리.",
+      "urls": [
+        "https://ryobi-shodoshima.jp/access/access_takamatsu/"
+      ],
+      "memo": "고속선/페리 승선장이 나뉘므로 '쇼도시마·나오시마 페리 승선장' 방향 확인."
+    },
+    {
+      "date": "5/29",
+      "segment": "다카마쓰항 → 이케다항",
+      "pass": "패스 2일차 / 적용 가능",
+      "boardAt": "다카마쓰항 국제료비페리 승선장",
+      "mode": "국제료비페리 다카마쓰 항로",
+      "alightAt": "쇼도시마 이케다항",
+      "checkpoint": "공식 시간표 기준 08:32 다카마쓰항 출발 → 09:32 이케다항 도착. 패스 적용이 명확한 항로.",
+      "urls": [
+        "https://ryobi-shodoshima.jp/timetable/timetable_takamatsu/",
+        "https://shikoku-guide.com/en/information/takamatsuikeda/"
+      ],
+      "memo": "패스 사용 시 창구에서 패스 화면 제시 후 승선권 교환 여부 확인."
+    },
+    {
+      "date": "5/29",
+      "segment": "이케다항 → 올리브공원 방향",
+      "pass": "별도 결제 전제",
+      "boardAt": "池田港ターミナル前 정류장",
+      "mode": "쇼도시마 올리브버스 坂手線(下り)",
+      "alightAt": "オリーブ公園口 정류장",
+      "checkpoint": "09:57 池田港ターミナル前 승차 → 10:08 オリーブ公園口 하차. 섬 내부 올리브버스는 패스 범위가 명확하지 않아 별도 결제 전제.",
+      "urls": [
+        "https://www.shodoshima-olive-bus.com/dia/",
+        "https://www.shodoshima-olive-bus.com/wp/wp-content/uploads/2021/09/dia_sakate_kudari.pdf"
+      ],
+      "memo": "09:57·11:58·14:05 세 편을 고정 이동축으로 봐야 함."
+    },
+    {
+      "date": "5/29",
+      "segment": "마루킨 간장기념관 → 이케다항",
+      "pass": "별도 결제 전제",
+      "boardAt": "마루킨前 정류장",
+      "mode": "쇼도시마 올리브버스 坂手線(上り)",
+      "alightAt": "池田内科クリニック(池田港前) 하차 후 이케다항 터미널 도보",
+      "checkpoint": "14:05 마루킨前 승차 → 14:31 池田内科クリニック(池田港前) 하차. 15:30 이케다항→다카마쓰항 페리까지 대기/승선 여유 확보.",
+      "urls": [
+        "https://www.shodoshima-olive-bus.com/dia/",
+        "https://www.shodoshima-olive-bus.com/wp/wp-content/uploads/2021/11/dia_sakate_nobori.pdf",
+        "https://ryobi-shodoshima.jp/timetable/timetable_takamatsu/"
+      ],
+      "memo": "대중교통 전제. 이 버스를 놓치면 15:30 페리 연결이 어려우므로 마루킨 주변 점심은 13:55까지 마무리."
+    },
+    {
+      "date": "5/29",
+      "segment": "이케다항 → 다카마쓰항",
+      "pass": "패스 2일차 / 적용 가능",
+      "boardAt": "이케다항 국제료비페리 승선장",
+      "mode": "국제료비페리",
+      "alightAt": "다카마쓰항",
+      "checkpoint": "패스 적용이 명확한 다카마쓰~이케다 항로로 복귀. 15:30→16:30편 기준.",
+      "urls": [
+        "https://shikoku-guide.com/en/information/takamatsuikeda/",
+        "https://ryobi-shodoshima.jp/timetable/timetable_takamatsu/"
+      ],
+      "memo": "기존 토노쇼항 복귀는 패스 적용이 불명확해서 메인 일정에서 제외."
+    },
+    {
+      "date": "참고",
+      "segment": "토노쇼항 → 다카마쓰항",
+      "pass": "메인 일정 미사용",
+      "boardAt": "토노쇼항",
+      "mode": "쇼도시마 페리 / 고속선",
+      "alightAt": "다카마쓰항",
+      "checkpoint": "토노쇼~다카마쓰는 패스 적용 여부 재확인 필요. 이번 수정본은 이케다항 복귀를 채택.",
+      "urls": [
+        "https://www.shikokuferry.com/timetable/takamatsu-tonosho"
+      ],
+      "memo": "대체 루트로만 보관."
+    },
+    {
+      "date": "5/29",
+      "segment": "다카마쓰항 → 다카마쓰칫코역/다카마쓰역",
+      "pass": "도보",
+      "boardAt": "다카마쓰항",
+      "mode": "도보",
+      "alightAt": "다카마쓰칫코역 또는 JR 다카마쓰역",
+      "checkpoint": "항구에서 코토덴 다카마쓰칫코역까지 도보 이동.",
+      "urls": [
+        "https://ryobi-shodoshima.jp/access/access_takamatsu/"
+      ],
+      "memo": "리쓰린/붓쇼잔 쪽으로 이어질 경우 다카마쓰칫코역 이용."
+    },
+    {
+      "date": "5/29",
+      "segment": "다카마쓰칫코/가와라마치 → 리쓰린공원/붓쇼잔",
+      "pass": "코토덴 별도권/온천권",
+      "boardAt": "코토덴 다카마쓰칫코역 또는 가와라마치역",
+      "mode": "코토덴",
+      "alightAt": "리쓰린공원역/붓쇼잔역",
+      "checkpoint": "코토덴은 오카야마·카가와 와이드패스 대상이 아님. 온천권/1일권 별도 확인.",
+      "urls": [
+        "https://www.kotoden.co.jp/publichtm/kotoden/eg/train.html",
+        "https://www.kotoden.co.jp/publichtm/kotoden/ticket/kotoden_onsen/index.html"
+      ],
+      "memo": "가와라마치 환승이 필요할 수 있음. 온천권 이용 시 구입처와 사용조건 확인."
+    },
+    {
+      "date": "5/30",
+      "segment": "다카마쓰 → 고토히라",
+      "pass": "패스 3일차 / 적용 가능",
+      "boardAt": "JR 다카마쓰역",
+      "mode": "JR 요산선/도산선 보통·쾌속",
+      "alightAt": "JR 고토히라역",
+      "checkpoint": "공식 패스 범위에 요산선 다카마쓰~간온지, 도산선 다도쓰~고토히라 포함.",
+      "urls": [
+        "https://japantravel.navitime.com/en/area/jp/depArrTimeList/00002576/00001834/00000035?direction=down"
+      ],
+      "memo": "직통 또는 다도쓰 환승. 특급/지정석은 별도 조건 확인."
+    },
+    {
+      "date": "5/30",
+      "segment": "고토히라 → 다카마쓰",
+      "pass": "패스 3일차 / 적용 가능",
+      "boardAt": "JR 고토히라역",
+      "mode": "JR 도산선/요산선 보통·쾌속",
+      "alightAt": "JR 다카마쓰역",
+      "checkpoint": "복귀도 패스 범위. 시간 여유가 있으면 직통, 아니면 다도쓰 환승.",
+      "urls": [
+        "https://japantravel.navitime.com/en/area/jp/depArrTimeList/00001834/00002576/00000035?direction=down"
+      ],
+      "memo": "고토히라궁 계단 일정 후 역까지 도보 시간을 넉넉히 잡기."
+    },
+    {
+      "date": "5/30",
+      "segment": "JR 다카마쓰역 → 이온몰 다카마쓰",
+      "pass": "별도 결제",
+      "boardAt": "JR 다카마쓰역 버스 정류장",
+      "mode": "코토덴 버스 이온몰 다카마쓰선",
+      "alightAt": "이온몰 다카마쓰",
+      "checkpoint": "패스 범위 아님. 코토덴 버스 시간표에서 왕복 시간 확인.",
+      "urls": [
+        "https://www.kotoden.co.jp/publichtm/bus/rosen/aeon/img/pdf/timetable.pdf"
+      ],
+      "memo": "쇼핑 후 복귀 막차/저녁 배차 확인."
+    },
+    {
+      "date": "5/30",
+      "segment": "이온몰 다카마쓰 → JR 다카마쓰역",
+      "pass": "별도 결제",
+      "boardAt": "이온몰 다카마쓰 버스 정류장",
+      "mode": "코토덴 버스",
+      "alightAt": "JR 다카마쓰역",
+      "checkpoint": "복귀편 시간표 확인.",
+      "urls": [
+        "https://www.kotoden.co.jp/publichtm/bus/rosen/aeon/img/pdf/timetable.pdf"
+      ],
+      "memo": "이자카야 일정 있으면 복귀시간 고정 추천."
+    },
+    {
+      "date": "5/31",
+      "segment": "JR 다카마쓰역 → 다카마쓰공항",
+      "pass": "패스 외",
+      "boardAt": "JR 다카마쓰역 3번 승차장",
+      "mode": "공항 리무진버스",
+      "alightAt": "다카마쓰공항",
+      "checkpoint": "국제선은 출발 90~120분 전 공항 도착 기준. 17:15 출발편이면 늦어도 15:45 전후 공항 도착 권장.",
+      "urls": [
+        "https://www.kotoden.co.jp/publichtm/bus/limousine/2012/pdf/20260329kudari.pdf"
+      ],
+      "memo": "공항행은 중간 하차 불가. 항공편 시간표와 리무진 시간표를 전날 재확인."
+    },
+    {
+      "date": "요약",
+      "segment": "패스 적용 가능성이 높은 이동",
+      "pass": "5/28~5/30",
+      "boardAt": "-",
+      "mode": "JR + 지정 선박",
+      "alightAt": "-",
+      "checkpoint": "다카마쓰~오카야마 마린라이너, 오카야마~구라시키, 다카마쓰~고토히라, 다카마쓰항~이케다항",
+      "urls": [
+        "https://tickets.jr-odekake.net/shohindb/view/consumer/tokutoku/download.html?fileId=20260223202038624&newwindow=true"
+      ],
+      "memo": "마린라이너는 쾌속/보통차 자유석 기준. 지정석/특급권은 별도."
+    },
+    {
+      "date": "요약",
+      "segment": "별도 결제 전제로 봐야 하는 이동",
+      "pass": "패스 외",
+      "boardAt": "-",
+      "mode": "공항버스/시내전차/코토덴/코토덴버스/올리브버스",
+      "alightAt": "-",
+      "checkpoint": "공항 리무진, 오카야마 전차, 코토덴, 이온몰 버스, 쇼도시마 섬 내부 올리브버스",
+      "urls": [],
+      "memo": "여행 예산에는 별도 이동비로 보는 게 안전."
+    },
+    {
+      "date": "요약",
+      "segment": "가장 주의할 이동",
+      "pass": "재검토",
+      "boardAt": "토노쇼항",
+      "mode": "토노쇼→다카마쓰 선박",
+      "alightAt": "다카마쓰항",
+      "checkpoint": "기존 일정처럼 토노쇼항에서 다카마쓰항으로 돌아오면 패스 적용이 불확실/불가 가능성. 패스 기준은 다카마쓰~이케다.",
+      "urls": [
+        "https://www.shikokuferry.com/timetable/takamatsu-tonosho",
+        "https://ryobi-shodoshima.jp/timetable/timetable_takamatsu/"
+      ],
+      "memo": "기존 일정은 보존. 이 5번째 시트에서만 주의사항으로 표시."
+    }
+  ],
+  "passNote": "오카야마·가가와 와이드패스 적용:\n-JR 다카마쓰↔오카야마\n-JR 오카야마↔구라시키\n-JR 다카마쓰↔고토히라\n-국제료비페리 다카마쓰항↔이케다항\n별도 결제:\n-공항 리무진버스\n-후라쿠엔버스\n-쇼도시마 올리브버스\n-코토덴 온천 입욕·승차권\n-이온몰 노선버스"
+}

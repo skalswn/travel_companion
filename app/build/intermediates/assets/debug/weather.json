@@ -1,0 +1,167 @@
+{
+  "place": "다카마쓰",
+  "lat": 34.34028,
+  "lng": 134.04639,
+  "slots": [
+    {
+      "date": "05/27 (수)",
+      "slot": "오전",
+      "hour": 9,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/27 (수)",
+      "slot": "오후",
+      "hour": 14,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/27 (수)",
+      "slot": "저녁",
+      "hour": 19,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/27 (수)",
+      "slot": "밤",
+      "hour": 22,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/28 (목)",
+      "slot": "오전",
+      "hour": 9,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/28 (목)",
+      "slot": "오후",
+      "hour": 14,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/28 (목)",
+      "slot": "저녁",
+      "hour": 19,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/28 (목)",
+      "slot": "밤",
+      "hour": 22,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/29 (금)",
+      "slot": "오전",
+      "hour": 9,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/29 (금)",
+      "slot": "오후",
+      "hour": 14,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/29 (금)",
+      "slot": "저녁",
+      "hour": 19,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/29 (금)",
+      "slot": "밤",
+      "hour": 22,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/30 (토)",
+      "slot": "오전",
+      "hour": 9,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/30 (토)",
+      "slot": "오후",
+      "hour": 14,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/30 (토)",
+      "slot": "저녁",
+      "hour": 19,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/30 (토)",
+      "slot": "밤",
+      "hour": 22,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/31 (일)",
+      "slot": "오전",
+      "hour": 9,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/31 (일)",
+      "slot": "오후",
+      "hour": 14,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/31 (일)",
+      "slot": "저녁",
+      "hour": 19,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    },
+    {
+      "date": "05/31 (일)",
+      "slot": "밤",
+      "hour": 22,
+      "emoji": "🌡️",
+      "desc": "미설정",
+      "tempC": null
+    }
+  ]
+}

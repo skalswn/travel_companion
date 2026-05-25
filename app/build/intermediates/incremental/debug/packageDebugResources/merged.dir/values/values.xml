@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0F1B3D</color>
+    <string name="app_name">Travel Companion</string>
+    <style name="Theme.TravelCompanion" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0F1B3D</item>
+        <item name="android:windowBackground">#0F1B3D</item>
+    </style>
+</resources>
